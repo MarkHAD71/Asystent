@@ -1,0 +1,34 @@
+{
+  "company_name": "HADENT",
+  "city": "Otwock",
+  "audience": "dorośli szukający opieki stomatologicznej, pacjenci z bólem zęba i osoby, które stresują się wizytą u dentysty",
+  "tone": "fachowy, prosty, spokojny i empatyczny, bez straszenia i obiecywania efektów leczenia",
+  "services": [
+    "konsultacje i przeglądy stomatologiczne",
+    "profilaktyka i higienizacja jamy ustnej",
+    "leczenie próchnicy i odbudowa zębów",
+    "leczenie kanałowe",
+    "konsultacje protetyczne"
+  ],
+  "customer_questions": [
+    "Ile kosztuje wizyta kontrolna u dentysty i co obejmuje?",
+    "Jak przygotować się do pierwszej wizyty w gabinecie stomatologicznym?",
+    "Co zrobić, jeśli ząb zacznie boleć wieczorem lub w weekend?",
+    "Jak wygląda znieczulenie miejscowe u dentysty?",
+    "Jak przygotować się do wizyty, jeśli bardzo się stresuję?",
+    "Czym różni się skaling od piaskowania zębów?",
+    "Jak często warto chodzić na przegląd stomatologiczny?",
+    "Jak wygląda leczenie próchnicy i założenie wypełnienia?",
+    "Kiedy potrzebne jest leczenie kanałowe i jak przebiega?",
+    "Co może oznaczać krwawienie dziąseł podczas szczotkowania?",
+    "Kiedy dentysta może zaproponować koronę zamiast wypełnienia?",
+    "Od czego zależy koszt leczenia zęba i kiedy można poznać wycenę?"
+  ],
+  "news_queries": [
+    "stomatologia Polska aktualności zdrowie jamy ustnej profilaktyka",
+    "Polskie Towarzystwo Stomatologiczne aktualności zalecenia dla pacjentów",
+    "leczenie zachowawcze endodoncja protetyka stomatologiczna nowe badania"
+  ],
+  "cta": "Skontaktuj się z gabinetem HADENT, jeśli chcesz umówić wizytę lub zapytać o dostępne usługi.",
+  "groq_model": "openai/gpt-oss-120b"
+}
